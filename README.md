@@ -6,7 +6,7 @@ Please refer to this link for live demo: [https://651e-2001-df0-2ed-4170-2e4d-54
 Please refer to this link for live demo: 
 
 ## Demonstration video: 
-Link: https://www.youtube.com/watch?v=IoUjdXixt40 
+Link: https://youtu.be/BxIp7sekMlo 
 
 ## Data preparation.   
 - Download the database from Mocheg: https://github.com/PLUM-Lab/Mocheg. Two requires compnents are: *Corpus3.csv* -- containning the text evidence, and *images/* directory containing image evidence.  
