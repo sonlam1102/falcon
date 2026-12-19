@@ -3,8 +3,6 @@
 ## NEW: LIVE demonstration 
 Please refer to this link for live demo: [https://651e-2001-df0-2ed-4170-2e4d-54ff-fe45-c99.ngrok-free.app ](https://4f49-2001-df0-2ed-4170-2e4d-54ff-fe45-c99.ngrok-free.app/)
 
-Please refer to this link for live demo: 
-
 ## Demonstration video: 
 Link: https://youtu.be/BxIp7sekMlo 
 
